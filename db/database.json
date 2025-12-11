@@ -1,0 +1,28 @@
+{
+  "vehicles": [
+    {
+      "matricule": "12345 ب 6",
+      "make": "Dacia",
+      "model": "Dokker",
+      "lastVisit": "2025-12-10T09:20:00.000Z"
+    },
+    {
+      "matricule": "98765 أ 10",
+      "make": "Peugeot",
+      "model": "301",
+      "lastVisit": "2025-12-10T10:05:00.000Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "1",
+      "matricule": "12345 ب 6",
+      "voiture": "Dacia Dokker",
+      "service": "Vidange",
+      "heure": "09:20",
+      "status": "En cours",
+      "date": "2025-12-10T09:20:00.000Z",
+      "price": 300
+    }
+  ]
+}
